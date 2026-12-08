@@ -1,10 +1,9 @@
 ATTENDIFY - STUDENT ATTENDANCE SYSTEM
 
 HOW TO RUN:
-1. Extract the ZIP file.
-2. Open the extracted "attendify" folder.
-3. Double-click index.html.
-4. The website will open in Chrome/Edge.
+1. Open the extracted "attendify" folder.
+2. Double-click index.html.
+3. The website will open in Chrome/Edge.
 
 FEATURES:
 - Dashboard
